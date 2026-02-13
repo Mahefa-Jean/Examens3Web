@@ -1,0 +1,16 @@
+1 - Comprehension du sujet : lire le sujet  (Takalo - Takalo) (ok)
+2 - Conception de base de donnee : creation de la base : takalo
+                                   creation des tables necessaires : 
+                                      - utilisateur admin : nom et mot de passe
+                                      - utilisateur simple : nom, prenom, adresse mail, mot de passe
+                                      - categorie : nom
+                                      - objet : nom , titre description , prix estimation , categorie , utilisateur simple
+                                      - image : url , objet
+3 - Page login (Admin) :
+     - Model : Admin.php
+     - Controlleur : AdminController.php
+     - View : login.php : formulaire de connexion admin
+     - Base : utilisateur admin
+     - Design : bootstrap
+     - Integration : - recuperer les donnees du formulaire
+                     - verifier les donnees avec la base de donnee
