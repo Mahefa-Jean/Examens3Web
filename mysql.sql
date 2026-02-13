@@ -27,7 +27,7 @@ CREATE TABLE objet (
     nom VARCHAR(100) NOT NULL,
     titre_description VARCHAR(255) NOT NULL,
     prix_estimation DECIMAL(10, 2),
-    categorie_id INT NOT NULL,
+    categorie_id INT NULL,
     id_utilisateur_proprietaire INT NOT NULL,
     FOREIGN KEY (categorie_id) REFERENCES categorie(id),
     FOREIGN KEY (id_utilisateur_proprietaire) REFERENCES utilisateur(id)
