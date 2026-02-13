@@ -7,12 +7,11 @@
                                       - objet : nom , titre description , prix estimation , categorie , utilisateur simple
                                       - image : url , objet
 3 - Page login (Admin) :
-     - Model : Admin.php (back) 
-               fonction : getAdmin
-                          isAdmin(nom,mot de passe)
+     - Model : Admin.php (back) (ok)
+               fonction : login($nom, $password) : verifie les donnees de connexion et retourne true ou false (ok)
      - Controlleur : AdminController.php (integ)
      - View : login.php : formulaire de connexion admin (front)
-     - Base : utilisateur admin (back)
+     - Base : utilisateur admin (back) (ok)
      - Design : bootstrap (front)
      - Integration : - recuperer les donnees du formulaire (integ)
                      - verifier les donnees avec la base de donnee (integ)
